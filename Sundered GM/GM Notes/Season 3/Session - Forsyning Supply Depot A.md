@@ -71,7 +71,7 @@ Here, the players have no choice: they must engage the train to reach the center
 ### How big is the room?
 The central room is 15m in radius. So, the furthest a player can fall is 15m. This would do 5d6 damage if they fall the entire way - pretty good.
 
-There are three rings, each of them at 5m. So the shortest distance they can fall is 5m for 1d6 damage. Again, makes sense.
+There are three rings, each of them at 5m. So the shortest distance they can fall is 5m for 1d6 damage. Again, makes sense. 
 
 The final explosion however will cause them to fall much, much further... 
 ## Loot
@@ -110,3 +110,10 @@ The final explosion however will cause them to fall much, much further...
 |18|Autonomous security drone|
 |19|Emergency lighting controls|
 |20|Experimental containment pod|
+## Outcome so far
+Blood mage dead
+Metal mage met
+Necromancer dead
+Magicless guy dead
+Illusionist met
+Demonologist not met
